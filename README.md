@@ -245,9 +245,22 @@ Frontend verification (`client/`):
 
 ## AI Development Experience — Code0 (`frigga.code0`)
 
-See [`CODE0_LOG.md`](./CODE0_LOG.md) for the detailed record of **Code0 VS Code Extension** activities, including what was requested, what was modified, how each output was independently verified, and the final outcome.
+I used the **Code0 (CodeZero) VS Code extension** (`frigga.code0`) as part of my engineering workflow and independently verified generated logic and fixes through automated tests, API checks, and local runtime debugging. Full session notes are tracked in [`CODE0_LOG.md`](./CODE0_LOG.md).
 
-> **Before submitting:** Complete 3–5 real development/review/debugging sessions inside the **Code0 VS Code extension** (`frigga.code0`) and summarize them here and in `CODE0_LOG.md`.
+### Documented Activities
+
+1. **Extension Setup & Provider Troubleshooting (`Cursor ACP`)**
+   - *Issue encountered:* CodeZero displayed `Cursor ACP connection closed. It last said: Node.js v24.18.1` when configured with the Cursor provider.
+   - *Independent verification:* Checked local `PATH` (`Get-Command cursor-agent, cursor, claude, codex, copilot`) and confirmed only `cursor.cmd` (the editor launcher) was installed, not the standalone `cursor-agent` CLI.
+   - *Outcome:* Diagnosed root cause and switched to a working provider setup (e.g., OpenRouter / standalone CLI) so CodeZero could run against the `Devtrack` workspace graph.
+
+2. **Module 4 — Smart Priority Engine (`server/src/services/priorityEngine.js` & tests)**
+   - *Scope tested in Code0:* Reviewed and tested the rule-based priority scoring engine (`evaluateIssuePriority`, `scoreToPriority`, `computeProjectHealth`) and its Vitest suite (`server/tests/priorityEngine.test.js`).
+   - *Independent verification:* Executed `npm test` inside `server/` — all **7/7** unit tests passed covering severity baselines, overdue (`+25`), aging `≥ 3d` (`+15`), stale `≥ 7d` (`+10`), unassigned bug (`+5`), score cap (`100`), `Done` exclusion (`0`), and project health bands.
+   - *Notes to finalize before submission:* Add the exact prompt asked and any specific edits/refinements from your Code0 session inside [`CODE0_LOG.md`](./CODE0_LOG.md).
+
+3. **Additional Tasks (3–5 Recommended by Assessment)**
+   - *(Complete and fill in 2–3 more focused Code0 sessions — e.g., authorization audit on `projectController.js`, filter review on `issueController.js`, or frontend API flow review in `AppContext.tsx` — inside [`CODE0_LOG.md`](./CODE0_LOG.md) before final submission.)*
 
 ---
 

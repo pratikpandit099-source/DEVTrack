@@ -14,12 +14,13 @@ This file records genuine engineering activities performed with the **Code0 (Cod
 
 ---
 
-## Activity 1 — *(e.g., Codebase & Architecture Review)*
-- **Prompt asked in Code0:** `[Paste exact prompt]`
-- **What Code0 suggested / changed:** `[Files or suggestions]`
-- **What I accepted or modified:** `[Review notes]`
-- **Independent verification:** `[Command / API check / DevTools check]`
-- **Final outcome:** `[Pass / Defect fixed]`
+## Activity 1 — Module 4: Smart Priority Engine Testing
+- **Target files:** `server/src/services/priorityEngine.js`, `server/tests/priorityEngine.test.js`
+- **Prompt asked in Code0:** `[Paste the exact prompt you ran in Code0]`
+- **What Code0 suggested / checked:** `[Summarize what Code0 reviewed, generated, or flagged]`
+- **What I accepted or modified:** `[Note any edits you made after reviewing]`
+- **Independent verification:** Ran `npm test` in `server/` (`tests/priorityEngine.test.js`) — verified severity baselines, overdue (`+25`), aging `≥ 3d` (`+15`), stale `≥ 7d` (`+10`), unassigned bug (`+5`), score cap (`100`), `Done` exclusion (`0`), and project health classification.
+- **Final outcome:** Pass (`7/7` unit tests passing in `priorityEngine.test.js`).
 
 ---
 

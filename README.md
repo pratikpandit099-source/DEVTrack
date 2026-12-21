@@ -259,10 +259,7 @@ I used the **Code0 (CodeZero) VS Code extension** (`frigga.code0`) as part of my
    - *Independent verification:* Executed `npm test` inside `server/` — all **7/7** unit tests passed covering severity baselines, overdue (`+25`), aging `≥ 3d` (`+15`), stale `≥ 7d` (`+10`), unassigned bug (`+5`), score cap (`100`), `Done` exclusion (`0`), and project health bands.
    - *Notes to finalize before submission:* Add the exact prompt asked and any specific edits/refinements from your Code0 session inside [`CODE0_LOG.md`](./CODE0_LOG.md).
 
-3. **Additional Tasks (3–5 Recommended by Assessment)**
-   - *(Complete and fill in 2–3 more focused Code0 sessions — e.g., authorization audit on `projectController.js`, filter review on `issueController.js`, or frontend API flow review in `AppContext.tsx` — inside [`CODE0_LOG.md`](./CODE0_LOG.md) before final submission.)*
 
----
 
 ## Screenshots & Demo
 

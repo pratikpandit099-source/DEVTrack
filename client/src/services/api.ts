@@ -1,6 +1,12 @@
 import axios from 'axios'
 
-export const API_BASE_URL = import.meta.env.VITE_API_URL || '/api'
+function normalizeApiBaseUrl(raw?: string): string {
+  const trimmed = (raw || '').trim().replace(/\/+$/, '')
+  if (!trimmed) return '/api'
+  return trimmed.endsWith('/api') ? trimmed : `${trimmed}/api`
+}
+
+export const API_BASE_URL = normalizeApiBaseUrl(import.meta.env.VITE_API_URL)
 export const TOKEN_STORAGE_KEY = 'devtrack_token'
 
 export const api = axios.create({
@@ -29,7 +35,7 @@ export function getApiErrorMessage(err: unknown, fallback = 'Request failed. Ple
     }
     if (data?.message) return data.message
     if (err.code === 'ERR_NETWORK') {
-      return 'Cannot reach the DevTrack backend server. Make sure it is running on port 5000.'
+      return 'Cannot reach the DevTrack backend server. It may be starting up — please retry in a few seconds.'
     }
   }
   if (err instanceof Error && err.message) return err.message

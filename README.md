@@ -1,5 +1,8 @@
 # DevTrack — Developer Issue Tracking & Project Management Platform
 
+**Live Demo:** [dev-7m9d-gamma.vercel.app](https://dev-7m9d-gamma.vercel.app) · **API Health:** [devtrack-y71h.onrender.com/api/health](https://devtrack-y71h.onrender.com/api/health)  
+**Demo Login:** `pratik@devtrack.io` / `devtrack123` *(or register a new account directly — note Render free tier may take ~30–50s to wake up on the first request after idle).*
+
 DevTrack is a lightweight, full-stack **MERN** issue tracking and project management platform built for small software development teams. It centralizes projects, bug/task reporting, workflow tracking (`Todo` → `In Progress` → `In Review` → `Done`), developer workload visibility, and transparent priority recommendations.
 
 ---
@@ -263,9 +266,10 @@ I used the **Code0 (CodeZero) VS Code extension** (`frigga.code0`) as part of my
 
 ## Screenshots & Demo
 
-- **Live Frontend:** `<add-vercel-url>`
-- **Live Backend API:** `<add-render-url>/api/health`
-- **Screenshots:** *(Add screenshots of Dashboard, Issues Kanban Board, Smart Priority Engine, Issue Details, and Login before submission.)*
+- **Live Frontend (Vercel):** https://dev-7m9d-gamma.vercel.app
+- **Live Backend API (Render):** https://devtrack-y71h.onrender.com/api/health
+- **Demo Credentials:** `pratik@devtrack.io` / `devtrack123` *(you can also register a new account)*
+- **Note:** The Render backend runs on the free tier, so the very first request after ~15 minutes of inactivity may take 30–50 seconds to wake up.
 
 ---
 
